@@ -1426,3 +1426,11 @@ h2.xl {
     letter-spacing: -.02em;
     margin-bottom: 14px;
 }
+
+
+/* phone: hero ring and chips must not widen the page (stops sideways wobble) */
+
+.hero {
+    overflow-x: hidden;
+    overflow-x: clip;
+}
