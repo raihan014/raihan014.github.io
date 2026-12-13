@@ -316,7 +316,7 @@ $('#yr').textContent = new Date().getFullYear();
 addEventListener('load', () => setTimeout(() => $('#ld').classList.add('h'), 500));
 
 /* looping typewriter: type, pause, backspace, next phrase */
-const TW = ["I break software on purpose.", "I build APIs and interfaces.", "I teach models to read Dhaka roads.", "I take photos and ride motorbikes."];
+const TW = ["I break software on purpose.", "I build APIs and interfaces.", "I learn how models think.", "I take photos and ride motorbikes."];
 (function () {
     const el = $('#tw');
     if (matchMedia('(prefers-reduced-motion:reduce)').matches) {
